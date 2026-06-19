@@ -59,5 +59,4 @@ node main.js
 ```
 
 ## Авторы
-Владимир Андреевич Пархоменко - ParkhomenkoV\
 Полина Долгая – dolgayapolina
